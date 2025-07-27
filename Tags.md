@@ -1,3 +1,19 @@
 Documenting the item tags in the mod. If you make an addon please fill them appropriately with your new stuff.
 
-TODO give me a few hours and I'll fill that up properly. 
+Only one of them has actual gameplay function: `gunswithoutroses:bullet_base`. It's Iron Bullets and anything equivalent (tune in for the future to see what else will be there). It's used for
+
+* Crafting Blazing/Explosive Bullets,
+* Being autoconverted into Blazing Bullets by the Blaze Gun.
+
+All others tag have no gameplay function and are simply to help search in EMI/JEI for now. So it's not a big deal if you forget to fill them.
+
+* `gunswithoutroses:bullet` contains all bullets.
+* `gunswithoutroses:gun` contains all guns, although you should **fill the subcategories instead of this one directly**.
+* `gunswithoutroses:gun/pistol` guns that don't fit in any other subcategory, like the Iron Gun.
+* `gunswithoutroses:gun/shotgun` guns that fire multiple projectiles per shot, like the Diamond Shotgun.
+* `gunswithoutroses:gun/sniper` guns with the headshot multiplier (and are mostly expected to have no spread), like the Diamond Sniper.
+* `gunswithoutroses:gun/gatling` guns that fire continuously when used, like the Diamond Gatling.
+* `gunswithoutroses:gun/burst` WIP, I don't expect base Guns Without Roses to include any of them tho.
+* `gunswithoutroses:gun/charge` WIP, I don't expect base Guns Without Roses to include any of them tho.
+
+Technically nothing prevents you from overlapping shotgun sniper and gatling on the same gun. I don't do that but if you do maybe add them to all relevant subtags?
