@@ -5,9 +5,10 @@ Only one of them has actual gameplay function: `gunswithoutroses:bullet_base`. I
 * Crafting Blazing/Explosive Bullets,
 * Being autoconverted into Blazing Bullets by the Blaze Gun.
 
+`gunswithoutroses:bullet` contains all bullets and is also what is allowed to be put inside the Bullet Bag (please don't put the Bullet Bag in it).
+
 All others tag have no gameplay function and are simply to help search in EMI/JEI for now. So it's not a big deal if you forget to fill them.
 
-* `gunswithoutroses:bullet` contains all bullets.
 * `gunswithoutroses:gun` contains all guns, although you should **fill the subcategories instead of this one directly**.
 * `gunswithoutroses:gun/pistol` guns that don't fit in any other subcategory, like the Iron Gun.
 * `gunswithoutroses:gun/shotgun` guns that fire multiple projectiles per shot, like the Diamond Shotgun.
