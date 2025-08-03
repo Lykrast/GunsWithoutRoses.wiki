@@ -1,11 +1,11 @@
 Documenting the item tags in the mod. If you make an addon please fill them appropriately with your new stuff.
 
-Only one of them has actual gameplay function: `gunswithoutroses:bullet_base`. It's Iron Bullets and anything equivalent (tune in for the future to see what else will be there). It's used for
+Only two of them have actual gameplay function: `gunswithoutroses:bullet_base`. It's Iron Bullets and anything equivalent (tune in for the future to see what else will be there). It's used for
 
 * Crafting Blazing/Explosive Bullets,
 * Being autoconverted into Blazing Bullets by the Blaze Gun.
 
-`gunswithoutroses:bullet` contains all bullets and is also what is allowed to be put inside the Bullet Bag (please don't put the Bullet Bag in it).
+The other is `gunswithoutroses:bullet` which contains all bullets and is also what is allowed to be put inside the Bullet Bag (please don't put the Bullet Bag in it).
 
 All others tag have no gameplay function and are simply to help search in EMI/JEI for now. So it's not a big deal if you forget to fill them.
 
