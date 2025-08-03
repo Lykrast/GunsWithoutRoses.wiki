@@ -14,7 +14,7 @@ All others tag have no gameplay function and are simply to help search in EMI/JE
 * `gunswithoutroses:gun/shotgun` guns that fire multiple projectiles per shot, like the Diamond Shotgun.
 * `gunswithoutroses:gun/sniper` guns with the headshot multiplier (and are mostly expected to have no spread), like the Diamond Sniper.
 * `gunswithoutroses:gun/gatling` guns that fire continuously when used, like the Diamond Gatling.
-* `gunswithoutroses:gun/burst` guns that fire in a short burst when used before having a normal colldown, base GWR will probably not add any.
+* `gunswithoutroses:gun/burst` guns that fire in a short burst when used before having a normal cooldown, base GWR will probably not add any.
 * `gunswithoutroses:gun/charge` guns that require charging before firing, like a Bow, base GWR will probably not add any.
 
 Technically nothing prevents you from overlapping shotgun sniper and gatling on the same gun. I don't do that but if you do maybe add them to all relevant subtags?
