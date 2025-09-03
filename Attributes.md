@@ -1,6 +1,6 @@
 This a guide to the attributes in the mod, as they can be unintuitive. This is for both modpack and addon makers.
 
-Nothing affects them in the base mod (well the potion effects do but they are unused right now) but I have an addon that will use them directly.
+Nothing affects them in the base mod (well the potion effects do but they are unused right now) but I have an addon planned that will use them directly.
 
 # Attribute table
 
