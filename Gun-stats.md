@@ -78,3 +78,5 @@ Burst rifles are a bit more complicated. They have 2 extra stats which are linke
 Burst rifles are used like gatlings, firing with their normal fire delay, but after "burst size" shots or when you release to stop firing they will go on cooldown for "burst delay" ticks, like if you fired a non-gatling gun.
 
 The RPM given next to fire delay is thus the RPM when actively firing, while the average one given next to burst delay is the average if you hold right click (so taking the burst size and delay into account). Use the former for dps within a burst and the latter for long term dps.
+
+Also, their fire delay is static, any modification that would apply to it (like Sleight of Hand) is instead applied to their burst delay.
