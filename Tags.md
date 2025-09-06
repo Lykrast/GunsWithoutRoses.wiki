@@ -19,7 +19,7 @@ All others tag have no gameplay function and are simply to help search in EMI/JE
 
 Technically nothing prevents you from overlapping shotgun sniper and gatling on the same gun. I don't do that but if you do maybe add them to all relevant subtags?
 
-There are also `gunswithoutroses:is_bullet` tag for both damage type and entity type (starting at version 2.4.2). If you're making an addon please fill them appropriately.
+There are also `gunswithoutroses:is_bullet` tag for both damage type and entity type (starting at version 2.5.0). If you're making an addon please fill them appropriately.
 
 * The damage one is for damage type that are considered to be dealt by a gun (currently just 1); might use it in a future addon, it's there for anyone else until then.
 * The entity one is for the different projectiles (in base GWR the normal and piercing projectiles). It's not used in base GWR but for example you can add that tag to the aether's entity tag so that guns do normal damage in the Aether.
