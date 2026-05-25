@@ -21,5 +21,5 @@ Technically nothing prevents you from overlapping shotgun sniper and gatling on 
 
 There are also `gunswithoutroses:is_bullet` tag for both damage type and entity type (starting at version 2.5.0). If you're making an addon please fill them appropriately.
 
-* The damage one is for damage type that are considered to be dealt by a gun (currently just 1); might use it in a future addon, it's there for anyone else until then.
+* The damage one is for damage type that are considered to be dealt by a gun (currently just 1); used for the knockback reduction and By Powder and Steel's Marksblades.
 * The entity one is for the different projectiles (in base GWR the normal and piercing projectiles). It's not used in base GWR but for example you can add that tag to the aether's entity tag so that guns do normal damage in the Aether.
